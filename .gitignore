@@ -1,6 +1,8 @@
 # Build output
 bin/
 obj/
+[Dd]ebug/
+[Rr]elease/
 
 # IDE
 .vs/
@@ -8,5 +10,14 @@ obj/
 *.user
 *.suo
 
+# NuGet / generated project files
+project.assets.json
+project.nuget.cache
+*.csproj.nuget.*
+
 # Runtime data (generated when the app runs)
 vehicules.json
+
+# OS
+desktop.ini
+Thumbs.db
